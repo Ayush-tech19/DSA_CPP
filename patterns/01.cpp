@@ -1,8 +1,8 @@
 // The boiler plate code for C++14
 #include <iostream>
-using namespace std;
+using namespace std;  
 int main() {
-    cout << "Hello, World!" << endl;
+    cout << "Hello World!" << endl;
     return 0;
 }
 // commands to run the code
