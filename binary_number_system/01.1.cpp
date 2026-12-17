@@ -1,7 +1,7 @@
-// Decimal to Binary Converstion(int datatype)(overflow in implicit constant conversion occure)
+//Binary to Decimal Converstion(int datatype)(overflow in implicit constant conversion occure)
 #include <iostream>
 using namespace std;
-int decToBin(int n){
+int binToDec(int n){
     int num = n;
     int pow = 1;
     int decNum = 0;
@@ -15,5 +15,5 @@ int decToBin(int n){
     
 }
 int main(){
-    cout<<decToBin(101010101010110);
+    cout<<binToDec(101010101010110);
 }
