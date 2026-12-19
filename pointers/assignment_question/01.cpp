@@ -5,7 +5,7 @@ int main(){
     int *ptr;
     x = 7;
     ptr = &x;
-    cout<<*ptr<<endl;  //derefrence
+    cout<<*ptr<<endl; //derefrence
     return 0;
 }
 // Out :: 7
