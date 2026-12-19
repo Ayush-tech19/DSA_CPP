@@ -10,9 +10,9 @@ int main(){
     // ascii value of 'A' is 65
     cho += a;  //65+32=97 = a
     *ptr += ch; //32+97= 129
-    cout<<a<<" "<<ch<<endl;
-    return 0;
+    cout<<a
 
 }
 // output
-// 129 a
+// 129 a<<" "<<ch<<endl;
+    return 0;
