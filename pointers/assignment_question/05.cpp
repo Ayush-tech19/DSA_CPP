@@ -10,7 +10,6 @@ void swap(int *x , int *y){
 }
 int main(){
     int a = 2 , b = 4;
-    int c ;
     // cout<<c; //garbage value
     cout<<a<<" "<<b<<endl;
     swap(&a, &b);
